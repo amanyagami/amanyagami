@@ -33,7 +33,7 @@ I build LLM systems from training and inference to secure, reliable deployment.
 | [pygments/pygments](https://github.com/pygments/pygments) | [✅ 1 merged](https://github.com/pygments/pygments/pull/3583) |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | [✅ 1 merged](https://github.com/unslothai/unsloth/pull/9912) |
 
-<sub>Auto-updated 2026-12-26 03:32 UTC by [update-oss-stats.yml](.github/workflows/update-oss-stats.yml) · includes public external PRs authored by amanyagami; excludes personal and excluded repositories</sub>
+<sub>Auto-updated 2026-12-26 12:00 UTC by [update-oss-stats.yml](.github/workflows/update-oss-stats.yml) · includes public external PRs authored by amanyagami; excludes personal and excluded repositories</sub>
 <!-- OSS-STATS:END -->
 
 ## Selected work
